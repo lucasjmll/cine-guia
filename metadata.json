@@ -1,5 +1,5 @@
 {
-  "name": "Biblioteca de Filmes e Séries",
+  "name": "CineGuia",
   "description": "Um front-end moderno, elegante e responsivo para buscar e explorar filmes e séries utilizando a API do TMDB, com suporte a favoritos, filtros e visualização detalhada.",
   "requestFramePermissions": [],
   "majorCapabilities": [
